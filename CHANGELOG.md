@@ -9,6 +9,11 @@ Unreleased section should follow [Release Toolkit](https://github.com/newrelic/r
 
 ## Unreleased
 
+## v2.7.13 - 2026-12-11
+
+### ⛓️ Dependencies
+- Updated golang patch version to v1.27.5
+
 ## v2.7.12 - 2026-11-19
 
 ### ⛓️ Dependencies
